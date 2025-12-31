@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 2. 修改主URL -->
+    <meta property="og:url" content="https://soiu.top">
+    <!-- 3. 添加Canonical标签 -->
+    <link rel="canonical" href="https://soiu.top">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highview Solutions - E-commerce Shipping & Analytics</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Highview Solutions</h1>
+                <p class="tagline">Intelligent E-commerce and Logistics Solutions</p>
+            </div>
+            <nav class="nav">
+                <a href="#features">Features</a>
+                <a href="#api">API</a>
+                <a href="#integrations">Integrations</a>
+                <a href="#contact">Contact</a>
+                <button class="btn-signup" onclick="showSignup()">Sign Up Free</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>The Ultimate E-commerce and Logistics Solution for Growing Businesses</h1>
+                <p class="hero-subtitle">From data-driven product research to global fulfillment and integrated shipping - all in one platform.</p>
+                <button class="btn-primary" onclick="showSignup()">Start Free Trial</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Highview Solutions Features</h2>
+            
+            <!-- Data Analysis -->
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-bar"></i>
+                </div>
+                <h3>DATA ANALYTICS PLATFORM</h3>
+                <ul>
+                    <li>Real-time sales data analytics for products and competitors.</li>
+                    <li>Advanced filtering to identify high-potential products with confidence.</li>
+                    <li>Market intelligence to discover profitable niches and revenue streams.</li>
+                </ul>
+            </div>
+            
+            <!-- Global Fulfillment -->
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-warehouse"></i>
+                </div>
+                <h3>GLOBAL FULFILLMENT NETWORK</h3>
+                <ul>
+                    <li>Secure storage facilities strategically located near your customers.</li>
+                    <li>Expand your retail footprint and client base worldwide.</li>
+                    <li>Seamless order management with integrated data exchange.</li>
+                    <li>Real-time inventory visibility accessible 24/7 from anywhere.</li>
+                </ul>
+            </div>
+            
+            <!-- Integrated Shipping -->
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-shipping-fast"></i>
+                </div>
+                <h3>INTEGRATED SHIPPING SOLUTIONS</h3>
+                <ul>
+                    <li>Unified account management for all your business channels.</li>
+                    <li>Centralized platform for order and shipment management.</li>
+                    <li>Multi-carrier rate comparison and optimal service selection.</li>
+                    <li>Streamlined business growth through single-platform efficiency.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Demo Section -->
+    <section id="api" class="api-section">
+        <div class="container">
+            <h2 class="section-title">Highview Solutions API</h2>
+            <div class="api-features">
+                <div class="api-feature"><i class="fas fa-tag"></i> shipping</div>
+                <div class="api-feature"><i class="fas fa-dollar-sign"></i> pricing</div>
+                <div class="api-feature"><i class="fas fa-map-marker-alt"></i> locations</div>
+                <div class="api-feature"><i class="fas fa-map-pin"></i> tracking</div>
+            </div>
+            
+            <div class="api-demo">
+                <h3>API Example: Create Shipping Label</h3>
+                <div class="code-container">
+                    <div class="code-header">
+                        <span>POST: https://api.highviewsolutions.com/v1/labels/create</span>
+                        <button class="btn-copy" onclick="copyCode()">Copy</button>
+                    </div>
+                    <pre><code id="api-code">{
+  "userId": 1001,
+  "from": {
+    "companyName": "Highview Solutions",
+    "personName": "ZHIMENG QIAN",
+    "countryCode": "US",
+    "phone": "+1 323 515 9683",
+    "stateCode": "CA",
+    "city": "Diamond Bar",
+    "addressLine1": "1142 S Diamond Bar Blvd",
+    "addressLine2": "Suite 549",
+    "zipCode": "91765"
+  },
+  "to": {
+    "personName": "Customer Name",
+    "countryCode": "US",
+    "stateCode": "CA",
+    "phone": "1234567890",
+    "city": "Los Angeles",
+    "addressLine1": "123 Main Street",
+    "zipCode": "90001"
+  },
+  "carrierCode": "fedex",
+  "serviceCode": "fedex_2_day",
+  "isTest": false,
+  "parcels": [
+    {
+      "packageNum": 1,
+      "length": "5",
+      "width": "5",
+      "height": "5",
+      "distanceUnit": "in",
+      "weight": "4",
+      "massUnit": "lb",
+      "packageCode": "standard_box",
+      "extra": {
+        "insurance": 399,
+        "isCod": true,
+        "codAmount": 399,
+        "paymentMethod": "any",
+        "dryIceWeight": 2
+      }
+    }
+  ],
+  "extra": {
+    "isStd": false,
+    "reference": "ORDER123456",
+    "reference2": "HVW-2025-001"
+  }
+}</code></pre>
+                </div>
+                <button class="btn-test-api" onclick="testApi()">Test Highview API</button>
+                <div id="api-result" class="api-result"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Integrations Section -->
+    <section id="integrations" class="integrations">
+        <div class="container">
+            <h2 class="section-title">Platform Integrations</h2>
+            <div class="platforms">
+                <div class="platform"><i class="fab fa-ebay"></i> ebay</div>
+                <div class="platform"><i class="fab fa-shopify"></i> shopify</div>
+                <div class="platform"><i class="fab fa-amazon"></i> amazon</div>
+                <div class="platform"><i class="fab fa-etsy"></i> etsy</div>
+                <div class="platform"><i class="fas fa-ship"></i> shipstation</div>
+                <div class="platform"><i class="fas fa-shopping-bag"></i> walmart</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Start Your Journey with Highview Solutions</h2>
+            <p>What to sell? Where to store? How to ship? Highview Solutions has the answers to all your e-commerce challenges.</p>
+            <button class="btn-primary" onclick="showSignup()">Get Started Free</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="contact-info">
+                <h3>CONTACT HIGHVIEW SOLUTIONS</h3>
+                <p><strong>Contact Person:</strong> ZHIMENG QIAN</p>
+                <p><strong>Email:</strong> qzmmike9@gmail.com</p>
+                <p><strong>Company Address:</strong><br>
+                   1142 S Diamond Bar Blvd, Suite 549<br>
+                   Diamond Bar, CA 91765 USA</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">API Documentation</a>
+            </div>
+            <p class="copyright">Copyright © Highview Solutions, Inc. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Signup Modal -->
+    <div id="signup-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Create Your Highview Solutions Account</h2>
+            <p class="modal-subtitle">Join thousands of e-commerce businesses using our platform</p>
+            <form id="signup-form">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Business Email" required>
+                <input type="text" placeholder="Company Name" required>
+                <input type="password" placeholder="Create Password" required>
+                <div class="form-note">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to Highview Solutions <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+                </div>
+                <button type="submit" class="btn-primary">Create Free Account</button>
+            </form>
+            <p class="modal-note">14-day free trial. No credit card required.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
